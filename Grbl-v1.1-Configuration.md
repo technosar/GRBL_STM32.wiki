@@ -74,13 +74,13 @@ The `x` of `$x=val` indicates a particular setting, while `val` is the setting v
 
 #### $x=val - Save Grbl setting
 
-The `$x=val` command saves or alters a Grbl setting, which can be done manually by sending this command when connected to Grbl through a serial terminal program, but most Grbl GUIs will do this for you as a user-friendly feature.
+The `$x=val` command alters a Grbl setting, which can be done manually by sending this command when connected to Grbl through a serial terminal program, but most Grbl GUIs will do this for you as a user-friendly feature.
 
 To manually change e.g. the microseconds step pulse option to 10us you would type this, followed by an enter:
 ```
 $0=10
 ```
-If everything went well, Grbl will respond with an 'ok' and this setting is stored in EEPROM and will be retained forever or until you change them. You can check if Grbl has received and stored your setting correctly by typing `$$` to view the system settings again.
+If everything went well, Grbl will respond with an 'ok' and this setting is stored in RAM. You can check if Grbl has received and stored your setting correctly by typing `$$` to view the system settings again.
 
 
 ***
@@ -134,7 +134,7 @@ NOTE: For more advanced usage, the internal pull-up resistor on the limit pins m
 
 #### $6 -  Probe pin invert, boolean
 
-By default, the probe pin is held normally-high with the Arduino's internal pull-up resistor. When the probe pin is low, Grbl interprets this as triggered. For the opposite behavior, just invert the probe pin by typing `$6=1`. Disable with `$6=0`. You may need a power cycle to load the change.
+By default, the probe pin is held normally-high with the STM32's internal pull-up resistor. When the probe pin is low, Grbl interprets this as triggered. For the opposite behavior, just invert the probe pin by typing `$6=1`. Disable with `$6=0`. You may need a power cycle to load the change.
 
 
 #### $10 - Status report, mask
