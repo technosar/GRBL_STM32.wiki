@@ -17,8 +17,9 @@ In 2009, **Simen Svale Skogsrud** graced the open-source community by writing an
 Makers who do milling and need a nice, simple controller for their system that will run on the ubiquitous 32 bits STM32F7X controllers. People who loathe to clutter their space with legacy PC-towers just for the parallel-port. Tinkerers who need a controller written in tidy, modular C as a basis for their project.
 
 ### Differences (with arduino)
-- **EEPROM** - No eeprom, data are volatile and must be sent at power up
-- **OUPUTS** - no direct ouputs on port, MC33879 spi support
+- **EEPROM** - no eeprom, data are volatile and must be sent at power up
+- **OUPUTS** - no direct outputs on port, MC33879 spi support
+- **USB**    - CDC USB classe is used for the communication, up to 12 Mb/s
 
 ### Nice features
 
