@@ -16,6 +16,10 @@ In 2009, **Simen Svale Skogsrud** graced the open-source community by writing an
 
 Makers who do milling and need a nice, simple controller for their system that will run on the ubiquitous 32 bits STM32F7X controllers. People who loathe to clutter their space with legacy PC-towers just for the parallel-port. Tinkerers who need a controller written in tidy, modular C as a basis for their project.
 
+### Differences (with arduino)
+- **EEPROM** - No eeprom, datas are voltile and must be send at power up
+- **OUPUTS** - no direct ouputs on port, MC33879 spi support
+
 ### Nice features
 
 Grbl is great for light duty production. We use it for all our milling, running it from our laptops or Raspberry Pis  or IMX6/8 using superb GUIs written for Grbl to stream G-code jobs. Grbl is written in highly optimized C utilizing all the clever features of the STM32FX chips to achieve precise timing and asynchronous operation. It is able to maintain more than **100kHz** step rate and delivers a clean, jitter free stream of control pulses.
