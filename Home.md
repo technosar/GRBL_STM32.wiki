@@ -1,7 +1,7 @@
 ***
 _Welcome to the Grbl wiki! Please feel free to modify these pages to help keep Grbl up-to-date!_
 
-![Grbl Logo](https://github.com/gnea/gnea-Media/blob/master/Grbl%20Logo/Grbl%20Logo%20250px.png?raw=true)
+![GitHub Logo](https://github.com/technosar/media/blob/master/grbl32%20logo.png)
 
 ### About Grbl
 Grbl is a free, open source, high performance software for controlling the motion of machines that move, that make things, or that make things move, and will run on a straight Arduino. If the maker movement was an industry, Grbl would be the industry standard.
