@@ -67,3 +67,10 @@ In the early days, Arduino-based CNC controllers did not have acceleration plann
 ### Limitations by design
 
 We have limited G-code-support by design. This keeps the Grbl source code simple, lightweight, and flexible, as we continue to develop, improve, and maintain stability with each new feature. Grbl supports all the common operations encountered in output from CAM-tools, but leave some human G-coders frustrated. No variables, no tool databases, no functions, no canned cycles, no arithmetic and no control structures. Just the basic machine operations and capabilities. Anything more complex, we think interfaces can handle those quite easily and translate them for Grbl.
+
+-----
+
+### Compilation
+GCC C/C++ compiler : SW4STM32 [link](https://www.openstm32.org/HomePage)
+IDE : ECLIPSE [link](https://www.eclipse.org/downloads/)
+STM32 configuration : STM32CubeMX [link](https://www.st.com/en/development-tools/stm32cubemx.html#get-software)
