@@ -22,7 +22,7 @@ Once connected
  you should get the Grbl-prompt, which looks like this:
 
 ```
-Grbl 1.1e ['$' for help]
+Grbl 1.1f ['$' for help]
 ```
 
 Type $ and press enter to have Grbl print a help message. You should not see any local echo of the $ and enter. Grbl should respond with:
@@ -41,7 +41,7 @@ The ‘$’-commands are Grbl system commands used to tweak the settings, view o
 The `$` system commands provide additional controls for the user, such as printing feedback on the current G-code parser modal state or running the homing cycle. This section explains what these commands are and how to use them.
 
 #### `$$`and `$x=val` - View and write Grbl settings
-See [Grbl v1.1 Configuration](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#grbl-settings) for more details on how to view and write setting and learn what they are.
+See [Grbl v1.1 Configuration](https://github.com/technosar/GRBL_STM32/wiki/Grbl-v1.1-Configuration#grbl-settings) for more details on how to view and write setting and learn what they are.
 
 #### `$#` - View gcode parameters
 
