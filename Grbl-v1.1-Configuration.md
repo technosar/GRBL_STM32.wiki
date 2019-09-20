@@ -1,3 +1,4 @@
+![GitHub Logo](https://github.com/technosar/media/blob/master/grbl32%20logo.png)
 #### _Quick-Links:_
 * [Grbl's Settings and What They Mean](#grbls-xval-settings-and-what-they-mean)
 * [Quick Guide to Setting Up Your Machine for the First Time](#quick-guide-to-setting-up-your-machine-for-the-first-time)
