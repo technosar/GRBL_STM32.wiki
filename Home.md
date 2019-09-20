@@ -71,6 +71,6 @@ We have limited G-code-support by design. This keeps the Grbl source code simple
 -----
 
 ### Compilation
-GCC C/C++ compiler : SW4STM32 [link](https://www.openstm32.org/HomePage)
-IDE : ECLIPSE [link](https://www.eclipse.org/downloads/)
-STM32 configuration : STM32CubeMX [link](https://www.st.com/en/development-tools/stm32cubemx.html#get-software)
+- GCC C/C++ compiler : SW4STM32 [link](https://www.openstm32.org/HomePage)
+- IDE : ECLIPSE [link](https://www.eclipse.org/downloads/)
+- STM32 configuration : STM32CubeMX [link](https://www.st.com/en/development-tools/stm32cubemx.html#get-software)
