@@ -1,3 +1,4 @@
+![GitHub Logo](https://github.com/technosar/media/blob/master/grbl32%20logo.png)
 #### _Quick-Links:_
 * [Joystick Implementation](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Jogging#joystick-implementation)
 * [Example: Joystick-Pendant Instructable](http://www.instructables.com/id/GRBL-CNC-Joystick-Pendant/)
