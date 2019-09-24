@@ -23,7 +23,7 @@ Makers who do milling and need a nice, simple controller for their system that w
 
 ### Nice features
 
-Grbl is great for light duty production. We use it for all our milling, running it from our laptops or Raspberry Pis  or IMX6/8 using superb GUIs written for Grbl to stream G-code jobs. Grbl is written in highly optimized C utilizing all the clever features of the STM32FX chips to achieve precise timing and asynchronous operation. It is able to maintain more than **100kHz** step rate and delivers a clean, jitter free stream of control pulses.
+Grbl is great for light duty production. We use it for all our milling, running it from our laptops or Raspberry Pis  or IMX6/8 using superb GUIs written for Grbl to stream G-code jobs. Grbl is written in highly optimized C utilizing all the clever features of the STM32FX chips to achieve precise timing and asynchronous operation. It is able to maintain more than **200kHz** step rate and delivers a clean, jitter free stream of control pulses.
 
 Grbl is for three axis machines. No rotation axes (yet) – just X, Y, and Z.
 
